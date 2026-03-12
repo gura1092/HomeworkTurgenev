@@ -1,0 +1,3 @@
+PlayerName: пап
+MaxLevel: 1
+Score: 0

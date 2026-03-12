@@ -1,0 +1,15 @@
+PlayerName: пап
+Level: 1
+Score: 0
+---
+PlayerName: Миша
+Level: 3
+Score: 130
+---
+PlayerName: vbif
+Level: 2
+Score: 20
+---
+PlayerName: Григори1
+Level: 1
+Score: 0

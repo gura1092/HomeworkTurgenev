@@ -1,0 +1,8 @@
+C:\Users\user\source\repos\Дзшка\Дзшка\bin\Debug\Дзшка.exe.config
+C:\Users\user\source\repos\Дзшка\Дзшка\bin\Debug\Дзшка.exe
+C:\Users\user\source\repos\Дзшка\Дзшка\bin\Debug\Дзшка.pdb
+C:\Users\user\source\repos\Дзшка\Дзшка\obj\Debug\Дзшка.csproj.AssemblyReference.cache
+C:\Users\user\source\repos\Дзшка\Дзшка\obj\Debug\Дзшка.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\Дзшка\Дзшка\obj\Debug\Дзшка.exe
+C:\Users\user\source\repos\Дзшка\Дзшка\obj\Debug\Дзшка.pdb
+C:\Users\user\source\repos\Дзшка\Дзшка\obj\Debug\Дзшка.exe.config
